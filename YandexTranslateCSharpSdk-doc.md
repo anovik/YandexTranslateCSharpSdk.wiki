@@ -1,26 +1,26 @@
-**YandexTranslateCSharpSdk** consists of three public classes:
+**YandexTranslateCSharpSdk** 
 
-**TranslateManager**
+Public class you should use is called
 
-The aim of this class is translate a piece of text from one language to another.
+**YandexTranslateSdk**
 
-    TranslateManager translateManager = new TranslateManager();
-    translateManager.ApiKey = "theKeyYouGotFromYandexHere";
+You are able to get access to all the functionality of Yandex.Translate with the help of this wrapper class.
+
+You can translate a piece of text from one language to another.
+
+    YandexTranslateSdk wrapper = new YandexTranslateSdk();
+    wrapper.ApiKey = "theKeyYouGotFromYandexHere";
     string englishText = "Hello, World";
-    string translatedText = await translateManager.TranslateText(englishText, "en-ru");
+    string translatedText = await wrapper.TranslateText(englishText, "en-ru");
 
-**LanguagesManager**
+Ggetting the list of languages supported by API is also possible:
 
-This class is intended for getting the list of languages supported by API:
-
-    LanguagesManager langManager = new LanguagesManager();
-    langManager.ApiKey = "theKeyYouGotFromYandexHere";
-    List<string> languages = await langManager.GetLanguages();            
-
-**DetectLanguageManager**
+    YandexTranslateSdk wrapper = new YandexTranslateSdk();
+    wrapper.ApiKey = "theKeyYouGotFromYandexHere";
+    List<string> languages = await wrapper.GetLanguages();            
 
 This class is able to detect language if it has some text.
 
-    DetectLanguageManager detectManager = new DetectLanguageManager();
-    detectManager.ApiKey = "theKeyYouGotFromYandexHere";
-    string result = await detectManager.DetectLanguage("Hello, World");
+    YandexTranslateSdk wrapper = new YandexTranslateSdk();
+    wrapper.ApiKey = "theKeyYouGotFromYandexHere";
+    string result = await wrapper.DetectLanguage("Hello, World");
