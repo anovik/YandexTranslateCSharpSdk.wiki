@@ -13,7 +13,7 @@ You can translate a piece of text from one language to another.
     string englishText = "Hello, World";
     string translatedText = await wrapper.TranslateText(englishText, "en-ru");
 
-Ggetting the list of languages supported by API is also possible:
+Getting the list of languages supported by API is also possible:
 
     YandexTranslateSdk wrapper = new YandexTranslateSdk();
     wrapper.ApiKey = "theKeyYouGotFromYandexHere";
