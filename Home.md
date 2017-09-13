@@ -10,11 +10,13 @@ Project includes C# library with wrapper methods for Yandex Translate API, Visua
 
 Requires .NET Framework 4.0 or higher. It has also a .NET Core version. The library is based on HttpClient. To use it in .NET 4.0, use Nuget package https://www.nuget.org/packages/Microsoft.Net.Http, versions of .NET 4.5 and higher and .NET Core have HttpClient by default.
 
-To run tests create key.txt in YandexTranslateCSharpSdkTests folder and put the key which you receive from Yandex here:
+To run tests get API key from Yandex:
 
 https://tech.yandex.com/keys/get/?service=trnsl
 
-List of supported languages can be found here:
+and put it into the file key.txt in YandexTranslateCSharpSdkTests.
+
+List of languages supported by Yandex.Translate API can be found here:
 
 https://tech.yandex.com/translate/doc/dg/concepts/api-overview-docpage/
 
