@@ -6,6 +6,12 @@ https://tech.yandex.com/translate
 
 Project includes C# library with wrapper methods for Yandex Translate API, Visual Studio unit tests for this library and WPF demo application for library. Project also includes .NET Core library, test for it and ASP.NET Core demo application.
 
+## Nuget
+
+You can add .NET Framework library to your project using Nuget:
+
+https://www.nuget.org/packages/YandexTranslateCSharpSdk
+
 ## Prerequisites
 
 Requires .NET Framework 4.0 or higher or .NET Core.  The library is based on HttpClient. To use it in .NET 4.0, use Nuget package https://www.nuget.org/packages/Microsoft.Net.Http, versions of .NET Framework 4.5 or higher and .NET Core have HttpClient by default.
